@@ -29,11 +29,7 @@ The goals of Lights Out are to:
 </ul>
 
 <p style="text-align: justify;">
-Study Status: Recruitment will begin in Fall 2025.
-</p>
-
-<p style="text-align: justify;">
-If you are interested in participating in the Lights Out study, please email us at <a href="mailto:LightsOut@ou.edu">LightsOut@ou.edu</a>!
+Study Status: Data collection has been completed.
 </p>
 
 <p style="font-style: italic; text-align: justify;">
