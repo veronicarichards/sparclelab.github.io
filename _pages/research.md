@@ -2,7 +2,7 @@
 title: "Research"
 layout: single
 permalink: /research
-date: 2025-09-19
+date: 2026-12-28
 excerpt: "The Southern Plains Alcohol Research on Consequences in Lived Environments (SPARCLE) Lab, based at the Health Promotion Research Center at the University of Oklahoma Health Sciences on the OU-Tulsa campus."
 ---
 
@@ -10,7 +10,31 @@ excerpt: "The Southern Plains Alcohol Research on Consequences in Lived Environm
 
 *Highlighted Publications*
 
+**2026**
+
+[*Daily-level drinking motives as predictors of transdermal alcohol concentration and alcohol-induced blackouts among young adults*](https://doi.org/10.1111/acer.70426)
+Shannon D. Glenn, Michael A. Russell, Robert J. Turrisi, Veronica L. Richards
+
+[*Validating a new-generation wrist-worn alcohol biosensor among persons with and without HIV in a laboratory setting*](https://doi.org/10.1111/acer.70424)
+Veronica L. Richards, Amadou Barrow, Seungjun Ahn, Andy Chavez Alvarez, Robert F. Leeman, Nancy P. Barnett, Eric C. Porges, Robert L. Cook, Yan Wang
+
+[*A theory-informed examination of biopsychosocial influences on transdermal alcohol concentration and next-day reports of alcohol-induced blackouts in young adults*](https://doi.org/10.1037/pha0000875)
+Veronica L. Richards, Shannon D. Glenn, Robert J. Turrisi, Kimberly A. Mallett, Sarah Ackerman, Carrie Wallace, Michael R. vanDellen, Michael A. Russell
+
+[*Contextual moderators of the relationship between alcohol-induced blackouts and alcohol-related consequences among young adults*](https://doi.org/10.1111/acer.70310)
+Veronica L. Richards, Shannon D. Glenn, Kimberly A. Mallett, Michael R. Sladek, Robert J. Turrisi, Julie M. Croff, Sarah Ackerman, Michael A. Russell
+
+[*The role of fall rate from transdermal alcohol concentration on alcohol-related consequences in college students*](https://doi.org/10.1111/acer.70369)
+Yiping Li, Veronica L. Richards, Shannon D. Glenn, Robert J. Turrisi, Kimberly A. Mallett, Michael A. Russell
+
+[*Daily-level associations between protective behavioral strategies, transdermal alcohol concentration, and alcohol-induced blackouts among young adults*](https://doi.org/10.1037/adb0001147)
+Shannon D. Glenn, Michael A. Russell, Robert J. Turrisi, Kimberly A. Mallett, Sarah Ackerman, Alyssa J. Altstaedter, Anne E. Ray, Veronica L. Richards
+
 **2025** 
+
+[*Alcohol consumption dynamics and day-to-day experiences of alcohol-related problems: Combining transdermal alcohol concentration sensors and daily self-reports in young adults' natural settings*](https://doi.org/10.1037/pha0000819)
+Michael A. Russell, Veronica L. Richards, Robert J. Turrisi, Yiping Li, Kimberly A. Mallett
+
 
 [*Effects of nicotine-alcohol co-use on alcohol-induced blackouts and other alcohol-related consequences in college students*](https://doi.org/10.1007/s00213-025-06830-x)
 Veronica L. Richards, Kimberly A. Mallett, Robert J. Turrisi, Jason A. Oliver, Julie M. Croff, Michael A. Russell 
