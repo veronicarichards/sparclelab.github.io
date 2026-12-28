@@ -2,7 +2,7 @@
 title: "Lights Out"
 layout: single
 permalink: /projects/lightsout
-date: 2025-09-19
+date: 2026-12-28
 excerpt: "A study aiming to understand the relationships between the combined use of alcohol with other substances (cannabis, nicotine), sleep, and blackouts in young adults."
 redirect_from:
   - /lightsout
